@@ -18,7 +18,7 @@
 
 ---
 
-## 🧠 **Project Overview**
+## 🧠 **Project Overview**.
 
 This project is an **AI-based conversational chatbot** built using **Spring Boot** and **OpenAI GPT API**, designed to function like **ChatGPT**.
 It enables users to **chat naturally**, **generate creative content**, **summarize information**, and **assist with coding and education**.

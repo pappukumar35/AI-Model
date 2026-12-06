@@ -25,7 +25,7 @@ It enables users to **chat naturally**, **generate creative content**, **summari
 
 > ✅ **Goal:** Build a **scalable, production-ready** AI-powered chatbot backend with REST API support.
 
----
+-------
 
 ## 🎯 **Key Features**
 
